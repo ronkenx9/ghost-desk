@@ -1,0 +1,17 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "lint-on-save",
+      "description": "Run ESLint on TypeScript files after the agent saves them. Safe no-op until the Vite app and ESLint are scaffolded (task 1).",
+      "trigger": "PostFileSave",
+      "matcher": "\\.(ts|tsx)$",
+      "timeout": 60,
+      "enabled": true,
+      "action": {
+        "type": "command",
+        "command": "npx eslint --fix --no-error-on-unmatched-pattern"
+      }
+    }
+  ]
+}

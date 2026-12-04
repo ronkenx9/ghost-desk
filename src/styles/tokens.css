@@ -1,0 +1,65 @@
+:root {
+  /* Classic 90s Old-School Desktop Palette (from uploaded UI inspo) */
+  --void: #008080;         /* Classic desktop teal fallback behind wallpaper */
+  --void-raised: #c0c0c0;  /* Classic silver-gray window & dialog surface */
+  --void-inset: #ffffff;   /* Classic crisp white document & input well */
+  --blood: #000080;        /* Classic royal navy active title bar & primary CTA */
+  --blood-hot: #1084d0;    /* Classic bright blue hover highlight */
+  --blood-dry: #808080;    /* Classic bevel shadow & inactive title bar */
+  --bone: #000000;         /* Crisp black primary text on silver/white */
+  --bone-dim: #404040;     /* High-contrast dark gray secondary text */
+  --ash: #808080;          /* Classic borders, dividers, disabled states */
+  --phosphor: #000080;     /* Classic navy progress blocks & status */
+  --amber: #8a4b00;        /* High-contrast amber warning on silver/white */
+  --focus: #000080;        /* Classic dotted focus ring */
+  --shadow: #000000;       /* Crisp black drop shadow */
+  --bevel-light: #ffffff;
+  --bevel-mid: #dfdfdf;
+  --bevel-dark: #808080;
+  --bevel-black: #000000;
+
+  /* Type scale (px) */
+  --text-11: 0.6875rem;
+  --text-13: 0.8125rem;
+  --text-14: 0.875rem;
+  --text-16: 1rem;
+  --text-18: 1.125rem;
+  --text-22: 1.375rem;
+  --text-28: 1.75rem;
+  --text-40: 2.5rem;
+
+  /* Spacing (4px grid) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Layout constants */
+  --title-bar-height: 28px;
+  --taskbar-height: 38px;
+  --window-padding: 14px;
+  --control-height: 28px;
+
+  /* Motion */
+  --duration-fast: 100ms;
+  --duration-normal: 160ms;
+  --duration-possess: 200ms;
+  --duration-seance: 1200ms;
+
+  --ease-possess: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-depart: cubic-bezier(0.4, 0, 1, 1);
+  --ease-sine: cubic-bezier(0.37, 0, 0.63, 1);
+}
+
+/* Reduced motion override */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-possess: 120ms;
+    --duration-seance: 0ms;
+  }
+}

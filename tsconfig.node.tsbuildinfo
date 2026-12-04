@@ -1,0 +1,1 @@
+{"root":["./vite.config.ts","./api/possess.ts","./server/sanitize.ts","./server/mcp/client.ts","./server/mcp/deskserver.ts","./server/prompts/drafty.ts","./server/prompts/rite.ts","./server/prompts/screech.ts","./server/prompts/smudge.ts"],"version":"5.6.3"}

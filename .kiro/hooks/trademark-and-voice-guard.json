@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "trademark-and-voice-guard",
+      "description": "After UI, prompt, or copy changes, remind the agent to keep original ghost names, block third-party marks, and follow voice rules.",
+      "trigger": "PostFileSave",
+      "matcher": "(src/ghosts/|server/prompts/|src/lib/blocklist|DESIGN\\.md|PRD\\.md|src/onboarding/)",
+      "enabled": true,
+      "action": {
+        "type": "agent",
+        "prompt": "A product file just changed. Quickly check the diff for two things and fix them if needed:\n1) Trademark safety: the UI and prompts must use only original names (The Ghost Desk, the Desk, Drafty, Smudge, The Rite, Screech, Folio). Remove or rewrite any third-party trademarks or lookalike character names for commercial office assistants, operating systems, paint programs, mail clients, or research attendants. Do not add likenesses of those characters.\n2) Voice: ghost asides and product chrome should be lowercase and casual; client-facing draft bodies should stay professional sentence case.\nIf the change is unrelated to copy or names, say so and stop. Do not start new features."
+      }
+    }
+  ]
+}

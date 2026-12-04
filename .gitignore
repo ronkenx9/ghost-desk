@@ -1,0 +1,34 @@
+# dependencies and tool caches
+node_modules/
+.npm/
+.cache/
+
+# build output (regenerable)
+dist/
+dist-ssr/
+build/
+out/
+coverage/
+.vercel/
+*.local
+
+# env and secrets — never commit keys
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# logs and OS
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+.idea/
+*.swp
+
+# IMPORTANT: do not ignore .kiro
+# Kiroween requires a public /.kiro directory (specs, hooks, steering)
+# at the repository root. Never add .kiro to this file.
