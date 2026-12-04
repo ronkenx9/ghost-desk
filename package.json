@@ -13,10 +13,10 @@
     "format": "prettier --write \"src/**/*.{ts,tsx}\""
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "^1.2.12",
-    "@ai-sdk/openai": "^1.3.24",
+    "@ai-sdk/anthropic": "^4.0.114",
+    "@ai-sdk/openai": "^4.0.129",
     "@modelcontextprotocol/sdk": "^1.32.2",
-    "ai": "^4.0.56",
+    "ai": "^7.1.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "zod": "^3.24.1",
